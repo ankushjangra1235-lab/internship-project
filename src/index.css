@@ -1,0 +1,6 @@
+/* Reset margins and body settings */
+html, body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
