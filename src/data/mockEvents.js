@@ -1,6 +1,21 @@
+import Iron_Man from '../assets/Iron_Man.jpg';
+import the_incridible_hulk from '../assets/The_incredible_Hulk.jpg';
+import iron from '../assets/iron man 2.jpg';
+import thor from '../assets/thor.jpg';
+import caption from '../assets/captain america.jpg';
+import The_avengers from '../assets/the avengers.jpg';
+import iron_man_3 from '../assets/iron man 3.jpg';
+import thor_dark_world from '../assets/thor dark world.jpg';
+import captian_america_winter from '../assets/captain america winter.jpg';
+import gardian_of_the_gelaxy from '../assets/gardian of the gelaxy.jpg';
+import avangers_age_of_ultrons from '../assets/Avengers Age of Ultron.jpg';
+import ant_man from '../assets/Ant-Man.jpg';
+import captian_america_civil_war from '../assets/Captain America Civil War.jpg';
+import Doctor_Strange from '../assets/Doctor Strange.jpg';
+import gardian_of_the_gelaxy2 from '../assets/gardian of the gelaxy 2.jpg';
+import comedyStagePoster from '../assets/comedy_stage_poster.png';
 import superheroMoviePoster from '../assets/superhero_movie_poster.png';
 import concertStagePoster from '../assets/concert_stage_poster.png';
-import comedyStagePoster from '../assets/comedy_stage_poster.png';
 
 export const mockEvents = [
   // ==================== MOVIES (Marvel Cinematic Universe) ====================
@@ -9,7 +24,7 @@ export const mockEvents = [
     title: "Iron Man (2008)",
     description: "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil, initiating the historic Marvel Cinematic Universe.",
     category: "Movie",
-    image: superheroMoviePoster,
+    image: Iron_Man,
     date: "2026-07-20",
     time: "02:00 PM",
     price: 12,
@@ -22,7 +37,7 @@ export const mockEvents = [
     title: "The Incredible Hulk (2008)",
     description: "Bruce Banner, a scientist on the run from the U.S. Government, must find a cure for his monster persona while dealing with a new, equally monstrous adversary known as the Abomination.",
     category: "Movie",
-    image: superheroMoviePoster,
+    image: the_incridible_hulk,
     date: "2026-07-20",
     time: "05:00 PM",
     price: 10,
@@ -35,7 +50,7 @@ export const mockEvents = [
     title: "Iron Man 2 (2010)",
     description: "With the world now aware of his identity as Iron Man, Tony Stark must contend with both his declining health and a vengeful Russian madman named Ivan Vanko.",
     category: "Movie",
-    image: superheroMoviePoster,
+    image: iron,
     date: "2026-07-21",
     time: "03:30 PM",
     price: 12,
@@ -48,7 +63,7 @@ export const mockEvents = [
     title: "Thor (2011)",
     description: "The powerful but arrogant god Thor is banished to Earth by his father Odin to live among humans, where he must learn humility and defend his new home from cosmic invaders.",
     category: "Movie",
-    image: superheroMoviePoster,
+    image: thor,
     date: "2026-07-22",
     time: "01:00 PM",
     price: 11,
@@ -61,7 +76,7 @@ export const mockEvents = [
     title: "Captain America: The First Avenger (2011)",
     description: "Steve Rogers, a rejected military soldier, transforms into Captain America after taking a dose of 'Super-Soldier serum'. He must stop the Red Skull from using a cosmic relic to conquer the world.",
     category: "Movie",
-    image: superheroMoviePoster,
+    image: caption ,
     date: "2026-07-22",
     time: "04:30 PM",
     price: 11,
@@ -74,7 +89,7 @@ export const mockEvents = [
     title: "The Avengers (2012)",
     description: "Earth's mightiest heroes must come together and learn to fight as a team to stop the mischievous Loki and his alien army from enslaving humanity.",
     category: "Movie",
-    image: superheroMoviePoster,
+    image: The_avengers,
     date: "2026-07-23",
     time: "07:00 PM",
     price: 15,
@@ -87,7 +102,7 @@ export const mockEvents = [
     title: "Iron Man 3 (2013)",
     description: "When Tony Stark's world is torn apart by a formidable terrorist called the Mandarin, he starts an odyssey of rebuild and retribution.",
     category: "Movie",
-    image: superheroMoviePoster,
+    image: iron_man_3,
     date: "2026-07-24",
     time: "06:00 PM",
     price: 12,
@@ -100,7 +115,7 @@ export const mockEvents = [
     title: "Thor: The Dark World (2013)",
     description: "Thor teams up with his deceitful brother Loki to save the Nine Realms from the Dark Elves led by the vengeful Malekith.",
     category: "Movie",
-    image: superheroMoviePoster,
+    image: thor_dark_world,
     date: "2026-07-24",
     time: "09:00 PM",
     price: 11,
@@ -113,7 +128,7 @@ export const mockEvents = [
     title: "Captain America: The Winter Soldier (2014)",
     description: "Steve Rogers struggles to embrace his role in the modern world and battles a new threat from old history: the mysterious assassin known as the Winter Soldier.",
     category: "Movie",
-    image: superheroMoviePoster,
+    image: captian_america_winter,
     date: "2026-07-25",
     time: "01:30 PM",
     price: 13,
@@ -126,7 +141,7 @@ export const mockEvents = [
     title: "Guardians of the Galaxy (2014)",
     description: "A group of intergalactic outlaws must band together to stop a fanatical warrior named Ronan from destroying the galaxy using a powerful orb.",
     category: "Movie",
-    image: superheroMoviePoster,
+    image: gardian_of_the_gelaxy,
     date: "2026-07-25",
     time: "08:00 PM",
     price: 14,
@@ -139,7 +154,7 @@ export const mockEvents = [
     title: "Avengers: Age of Ultron (2015)",
     description: "When Tony Stark jumpstarts a dormant peacekeeping program, things go horribly wrong and the Avengers must reassemble to stop the artificial intelligence Ultron.",
     category: "Movie",
-    image: superheroMoviePoster,
+    image: avangers_age_of_ultrons,
     date: "2026-07-26",
     time: "04:00 PM",
     price: 15,
@@ -152,7 +167,7 @@ export const mockEvents = [
     title: "Ant-Man (2015)",
     description: "Armed with a super-suit with the astonishing ability to shrink in scale but increase in strength, con-man Scott Lang must embrace his inner hero.",
     category: "Movie",
-    image: superheroMoviePoster,
+    image: ant_man,
     date: "2026-07-27",
     time: "02:30 PM",
     price: 10,
@@ -165,7 +180,7 @@ export const mockEvents = [
     title: "Captain America: Civil War (2016)",
     description: "Political involvement in the Avengers' affairs causes a deep rift between former allies Captain America and Iron Man, dividing the team into two warring factions.",
     category: "Movie",
-    image: superheroMoviePoster,
+    image: captian_america_civil_war,
     date: "2026-07-28",
     time: "07:30 PM",
     price: 15,
@@ -178,7 +193,7 @@ export const mockEvents = [
     title: "Doctor Strange (2016)",
     description: "After a terrible car accident ruins his hands, renowned neurosurgeon Stephen Strange embarks on a journey of healing only to discover the secrets of the mystic arts.",
     category: "Movie",
-    image: superheroMoviePoster,
+    image: Doctor_Strange,
     date: "2026-07-29",
     time: "06:00 PM",
     price: 13,
